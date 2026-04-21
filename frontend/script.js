@@ -239,3 +239,4 @@ function showToast(msg, type = '') {
   t.classList.remove('hidden');
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => t.classList.add('hidden'), 3000);
+}
